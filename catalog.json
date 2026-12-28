@@ -426,6 +426,18 @@
       "zh-Hant": "完成",
       "ms": "Selesai"
     },
+    "catalog.join": {
+      "en": "Join SoloLab recommendations",
+      "zh-Hans": "加入 SoloLab 推荐",
+      "zh-Hant": "加入 SoloLab 推薦",
+      "ms": "Sertai cadangan SoloLab"
+    },
+    "catalog.joinHint": {
+      "en": "Joining is optional. When on, this app may show a recommendation for another SoloLab app at the end of some pages, and this catalog becomes available. Turn it off anytime to stop all recommendations.",
+      "zh-Hans": "是否加入完全自愿。开启后，本应用会在部分页面末尾推荐我们的其他应用，并可浏览此目录；随时关闭即可停止所有推荐。",
+      "zh-Hant": "是否加入完全自願。開啟後，本應用會在部分頁面末尾推薦我們的其他應用，並可瀏覽此目錄；隨時關閉即可停止所有推薦。",
+      "ms": "Penyertaan adalah pilihan. Apabila dihidupkan, aplikasi ini mungkin memaparkan cadangan aplikasi SoloLab lain di hujung sesetengah halaman dan katalog ini tersedia. Matikannya bila-bila masa untuk menghentikan semua cadangan."
+    },
     "cluster.aviation": {
       "en": "Aviation & Flight",
       "zh-Hans": "航空与飞行",
