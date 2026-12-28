@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-28",
+  "config": {
+    "remoteBaseURL": "https://lyman777-beep.github.io/SoloPromoPublic",
+    "providerToken": "129322743",
+    "mediaTypeToken": "8",
+    "minInstallAgeHours": 48,
+    "catalogTokenPattern": "cat_{host}_{target}_{locale}",
+    "clusterOrder": [
+      "aviation",
+      "everyday"
+    ],
+    "caps": {
+      "perScreen": 1,
+      "perSession": 1,
+      "perHostPer7Days": 2,
+      "perTargetCooldownDays": 14,
+      "dismissStreakThreshold": 2,
+      "dismissCooldownDays": 30,
+      "sessionGapMinutes": 30,
+      "remoteRefreshHours": 12
+    }
+  },
+  "apps": [
+    {
+      "id": "avio_dex",
+      "shortCode": "avdx",
+      "cluster": "aviation",
+      "status": "live",
+      "name": {
+        "en": "AvioDex"
+      },
+      "icon": "avio_dex.png",
+      "platforms": {
+        "ios": {
+          "storeId": "6840225634",
+          "priceModel": "free_iap",
+          "uiLocales": [
+            "en"
+          ],
+          "meta": {
+            "en": "Free · In-App Purchases · English UI · iPhone",
+            "zh-Hans": "免费下载 · 含内购 · 英文界面 · iPhone",
+            "zh-Hant": "免費下載 · 含內購 · 英文介面 · iPhone",
+            "ms": "Percuma · Pembelian Dalam App · UI Inggeris · iPhone"
+          }
+        },
+        "android": null
+      },
+      "taglines": {
+        "en": "86,000+ airports and airlines, offline — with METAR/TAF decoded.",
+        "zh-Hans": "86,000+ 机场与航司资料离线查，METAR/TAF 一读就懂。",
+        "zh-Hant": "86,000+ 機場與航司資料離線查，METAR/TAF 一讀就懂。",
+        "ms": "86,000+ lapangan terbang & syarikat penerbangan luar talian; METAR/TAF dihuraikan."
+      }
+    },
+    {
+      "id": "ontime_crew",
+      "shortCode": "otc",
+      "cluster": "aviation",
+      "status": "live",
+      "name": {
+        "en": "OnTime Crew"
+      },
+      "icon": "ontime_crew.png",
+      "platforms": {
+        "ios": {
+          "storeId": "6802536762",
+          "priceModel": "free_iap",
+          "uiLocales": [
+            "en",
+            "zh-Hans",
+            "zh-Hant"
+          ],
+          "meta": {
+            "en": "Free · In-App Purchases · iPhone",
+            "zh-Hans": "免费下载 · 含内购 · iPhone",
+            "zh-Hant": "免費下載 · 含內購 · iPhone",
+            "ms": "Percuma · Pembelian Dalam App · iPhone"
+          }
+        },
+        "android": null
+      },
+      "taglines": {
+        "en": "One report time in — wake-up, leave-home and sign-in reminders out.",
+        "zh-Hans": "只填一次报到时间，出门、报到、起床都替你算好并提醒。",
+        "zh-Hant": "只填一次報到時間，出門、報到、起床都替你算好並提醒。",
+        "ms": "Satu masa lapor, terus dapat peringatan bangun, keluar rumah & daftar masuk."
+      }
+    },
+    {
+      "id": "focus_clip",
+      "shortCode": "fc",
+      "cluster": "everyday",
+      "status": "live",
+      "name": {
+        "en": "FocusClip"
+      },
+      "icon": "focus_clip.png",
+      "platforms": {
+        "ios": {
+          "storeId": "6804349297",
+          "priceModel": "free_iap",
+          "uiLocales": [
+            "en",
+            "zh-Hans"
+          ],
+          "meta": {
+            "en": "Free · In-App Purchases · iPhone",
+            "zh-Hans": "免费下载 · 含内购 · iPhone",
+            "zh-Hant": "免費下載 · 含內購 · iPhone",
+            "ms": "Percuma · Pembelian Dalam App · iPhone"
+          }
+        },
+        "android": null
+      },
+      "taglines": {
+        "en": "Set a bedtime window, lock chosen apps, and wake up to your score.",
+        "zh-Hans": "睡前定好时段，到点自动管住你选的应用，第二天早上自动结算。",
+        "zh-Hant": "睡前定好時段，到點自動管住你選的應用，第二天早上自動結算。",
+        "ms": "Tetapkan waktu tidur, kunci aplikasi pilihan, dan lihat skor pada waktu pagi."
+      }
+    },
+    {
+      "id": "fee_capture",
+      "shortCode": "fee",
+      "cluster": "everyday",
+      "status": "live",
+      "name": {
+        "en": "FeeCapture"
+      },
+      "icon": "fee_capture.png",
+      "platforms": {
+        "ios": {
+          "storeId": "6804345132",
+          "priceModel": "free_iap",
+          "uiLocales": [
+            "en"
+          ],
+          "meta": {
+            "en": "Free · In-App Purchases · English UI · iPhone",
+            "zh-Hans": "免费下载 · 含内购 · 英文界面 · iPhone",
+            "zh-Hant": "免費下載 · 含內購 · 英文介面 · iPhone",
+            "ms": "Percuma · Pembelian Dalam App · UI Inggeris · iPhone"
+          }
+        },
+        "android": null
+      },
+      "taglines": {
+        "en": "Log billable time in seconds after each call and see what you'd have missed.",
+        "zh-Hans": "通话结束随手记一笔，把漏掉的计费时间变成看得见的收入。",
+        "zh-Hant": "通話結束隨手記一筆，把漏掉的計費時間變成看得見的收入。",
+        "ms": "Catat masa boleh bil selepas setiap panggilan dan lihat hasil yang sering terlepas."
+      }
+    },
+    {
+      "id": "qik_voice",
+      "shortCode": "qik",
+      "cluster": "everyday",
+      "status": "live",
+      "name": {
+        "en": "QikVoice"
+      },
+      "icon": "qik_voice.png",
+      "platforms": {
+        "ios": {
+          "storeId": "6846645469",
+          "priceModel": "free_iap",
+          "uiLocales": [
+            "en",
+            "zh-Hans",
+            "zh-Hant",
+            "ms"
+          ],
+          "meta": {
+            "en": "Free · In-App Purchases · iPhone",
+            "zh-Hans": "免费下载 · 含内购 · iPhone",
+            "zh-Hant": "免費下載 · 含內購 · iPhone",
+            "ms": "Percuma · Pembelian Dalam App · iPhone"
+          }
+        },
+        "android": {
+          "package": "com.sololabstudio.qikvoice",
+          "priceModel": "free_ads_iap",
+          "uiLocales": [
+            "en",
+            "zh-Hans",
+            "zh-Hant",
+            "ms"
+          ],
+          "meta": {
+            "en": "Free · Ads & In-App Purchases · Android",
+            "zh-Hans": "免费 · 含广告与应用内购买 · Android",
+            "zh-Hant": "免費 · 含廣告與應用內購買 · Android",
+            "ms": "Percuma · Iklan & Pembelian Dalam App · Android"
+          }
+        }
+      },
+      "taglines": {
+        "en": "Skips the silence and keeps only what's worth hearing.",
+        "zh-Hans": "自动跳过静音，只保留有声音的片段，回听不用再快进。",
+        "zh-Hant": "自動跳過靜音，只保留有聲音的片段，回聽不用再快進。",
+        "ms": "Langkau senyap — hanya simpan bahagian yang ada bunyi."
+      }
+    },
+    {
+      "id": "filter_calls",
+      "shortCode": "fltc",
+      "cluster": "everyday",
+      "status": "live",
+      "name": {
+        "en": "FilterCalls"
+      },
+      "icon": "filter_calls.png",
+      "platforms": {
+        "ios": null,
+        "android": {
+          "package": "com.FilterCalls",
+          "priceModel": "free_ads",
+          "uiLocales": [
+            "en"
+          ],
+          "meta": {
+            "en": "Free · Contains ads · Android",
+            "zh-Hans": "免费 · 含广告 · Android",
+            "zh-Hant": "免費 · 含廣告 · Android",
+            "ms": "Percuma · Mengandungi iklan · Android"
+          }
+        }
+      },
+      "taglines": {
+        "en": "Block hidden numbers and unknown callers your way, with schedules and exemptions.",
+        "zh-Hans": "隐藏号码、陌生来电按你的规则拦截，还能定时段、设豁免。",
+        "zh-Hant": "隱藏號碼、陌生來電按你的規則攔截，還能定時段、設豁免。",
+        "ms": "Sekat nombor tersembunyi & panggilan asing ikut cara anda, dengan jadual & pengecualian."
+      }
+    },
+    {
+      "id": "haltit",
+      "shortCode": "halt",
+      "cluster": "everyday",
+      "status": "live",
+      "name": {
+        "en": "Haltit"
+      },
+      "icon": "haltit.png",
+      "platforms": {
+        "ios": null,
+        "android": {
+          "package": "com.sololabstudio.haltit",
+          "priceModel": "free_ads",
+          "uiLocales": [
+            "en"
+          ],
+          "meta": {
+            "en": "Free · Contains ads · Android",
+            "zh-Hans": "免费 · 含广告 · Android",
+            "zh-Hant": "免費 · 含廣告 · Android",
+            "ms": "Percuma · Mengandungi iklan · Android"
+          }
+        }
+      },
+      "taglines": {
+        "en": "One tap stops a whole list of background apps and gives memory and battery back.",
+        "zh-Hans": "一键把一整排后台应用停掉，把内存和电量留给正事。",
+        "zh-Hant": "一鍵把一整排背景應用停掉，把記憶體和電量留給正事。",
+        "ms": "Satu ketikan hentikan senarai aplikasi latar belakang — jimat memori & bateri."
+      }
+    }
+  ],
+  "placements": [
+    {
+      "id": "avodex.airport_detail.footer",
+      "host": "avio_dex",
+      "platforms": [
+        "ios"
+      ],
+      "target": "ontime_crew",
+      "variant": "card",
+      "coreEvent": "airport_detail_view",
+      "minCoreEvents": 2,
+      "locales": [
+        "en"
+      ],
+      "campaignToken": "avdx_apt_otc_{locale}",
+      "priority": 10,
+      "enabled": true
+    },
+    {
+      "id": "ontime.timeline.footer",
+      "host": "ontime_crew",
+      "platforms": [
+        "ios"
+      ],
+      "target": "avio_dex",
+      "variant": "card",
+      "coreEvent": "timeline_viewed",
+      "minCoreEvents": 2,
+      "locales": [
+        "en",
+        "zh-Hans",
+        "zh-Hant"
+      ],
+      "campaignToken": "otc_tl_avdx_{locale}",
+      "priority": 10,
+      "enabled": true
+    },
+    {
+      "id": "haltit.complete.footer",
+      "host": "haltit",
+      "platforms": [
+        "android"
+      ],
+      "target": "filter_calls",
+      "variant": "compact",
+      "coreEvent": "batch_complete",
+      "minCoreEvents": 1,
+      "locales": [
+        "en"
+      ],
+      "campaignToken": "",
+      "priority": 10,
+      "enabled": true
+    },
+    {
+      "id": "filtercalls.main.ad_slot",
+      "host": "filter_calls",
+      "platforms": [
+        "android"
+      ],
+      "target": "haltit",
+      "variant": "compact",
+      "coreEvent": "host_value_action",
+      "minCoreEvents": 1,
+      "locales": [
+        "en"
+      ],
+      "campaignToken": "",
+      "priority": 10,
+      "enabled": true
+    }
+  ],
+  "strings": {
+    "promo.label": {
+      "en": "More from SoloLab",
+      "zh-Hans": "来自 SoloLab 的推荐",
+      "zh-Hant": "來自 SoloLab 的推薦",
+      "ms": "Daripada SoloLab"
+    },
+    "promo.view": {
+      "en": "View",
+      "zh-Hans": "查看",
+      "zh-Hant": "查看",
+      "ms": "Lihat"
+    },
+    "promo.dismiss": {
+      "en": "Hide {app} recommendation",
+      "zh-Hans": "不再推荐 {app}",
+      "zh-Hant": "不再推薦 {app}",
+      "ms": "Sembunyikan cadangan {app}"
+    },
+    "promo.dismissed": {
+      "en": "Hidden {app} recommendations",
+      "zh-Hans": "已隐藏 {app} 的推荐",
+      "zh-Hant": "已隱藏 {app} 的推薦",
+      "ms": "Cadangan {app} disembunyikan"
+    },
+    "promo.undo": {
+      "en": "Undo",
+      "zh-Hans": "撤销",
+      "zh-Hant": "復原",
+      "ms": "Batal"
+    },
+    "promo.a11y": {
+      "en": "Recommended: {app}, from SoloLab",
+      "zh-Hans": "推荐：{app}，来自 SoloLab",
+      "zh-Hant": "推薦：{app}，來自 SoloLab",
+      "ms": "Disyorkan: {app}, daripada SoloLab"
+    },
+    "promo.storeError": {
+      "en": "Couldn't open the App Store.",
+      "zh-Hans": "无法打开 App Store。",
+      "zh-Hant": "無法開啟 App Store。",
+      "ms": "Tidak dapat membuka App Store."
+    },
+    "catalog.entry": {
+      "en": "More from SoloLab",
+      "zh-Hans": "更多 SoloLab 应用",
+      "zh-Hant": "更多 SoloLab 應用",
+      "ms": "Lagi daripada SoloLab"
+    },
+    "catalog.title": {
+      "en": "More from SoloLab",
+      "zh-Hans": "更多 SoloLab 应用",
+      "zh-Hant": "更多 SoloLab 應用",
+      "ms": "Lagi daripada SoloLab"
+    },
+    "catalog.subtitle": {
+      "en": "Small tools we make, grouped by what they do — pick one that fits.",
+      "zh-Hans": "我们做的小工具，按用途分组——挑一个顺手的。",
+      "zh-Hant": "我們做的小工具，按用途分組——挑一個順手的。",
+      "ms": "Alat kecil kami, dikumpulkan mengikut kegunaan — pilih yang sesuai."
+    },
+    "catalog.showRelated": {
+      "en": "Show recommendation cards at the end of pages",
+      "zh-Hans": "在页面末尾显示推荐卡片",
+      "zh-Hant": "在頁面末尾顯示推薦卡片",
+      "ms": "Tunjukkan kad cadangan di hujung halaman"
+    },
+    "catalog.restore": {
+      "en": "Restore hidden recommendations",
+      "zh-Hans": "恢复已隐藏的推荐",
+      "zh-Hant": "恢復已隱藏的推薦",
+      "ms": "Pulihkan cadangan tersembunyi"
+    },
+    "catalog.privacyNote": {
+      "en": "Recommendations are only for our own apps. No third-party ads, no tracking.",
+      "zh-Hans": "推荐只来自 SoloLab 自家应用，不含第三方广告，也不会追踪你。",
+      "zh-Hant": "推薦只來自 SoloLab 自家應用，不含第三方廣告，也不會追蹤你。",
+      "ms": "Cadangan hanya untuk aplikasi kami sendiri. Tiada iklan pihak ketiga, tiada penjejakan."
+    },
+    "catalog.close": {
+      "en": "Done",
+      "zh-Hans": "完成",
+      "zh-Hant": "完成",
+      "ms": "Selesai"
+    },
+    "cluster.aviation": {
+      "en": "Aviation & Flight",
+      "zh-Hans": "航空与飞行",
+      "zh-Hant": "航空與飛行",
+      "ms": "Penerbangan & Terbang"
+    },
+    "cluster.everyday": {
+      "en": "Everyday & Productivity",
+      "zh-Hans": "日常效率",
+      "zh-Hant": "日常效率",
+      "ms": "Harian & Produktiviti"
+    },
+    "catalog.showRelatedHint": {
+      "en": "When off, recommendation cards stop appearing at the end of pages. This catalog is always available here.",
+      "zh-Hans": "关闭后，页面末尾不再出现推荐卡片；本目录仍可随时打开。",
+      "zh-Hant": "關閉後，頁面末尾不再出現推薦卡片；本目錄仍可隨時打開。",
+      "ms": "Apabila dimatikan, kad cadangan tidak lagi muncul di hujung halaman. Katalog ini sentiasa tersedia di sini."
+    }
+  }
+}
